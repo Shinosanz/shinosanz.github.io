@@ -94,6 +94,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px
 footer{background:var(--suit);color:#cfc9d8;font-size:14px}
 footer a{color:#ff8fbb}
 @media(max-width:600px){table{font-size:13.5px}th,td{padding:7px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:400}.stack td:empty{display:none}}
+.pages{display:flex;gap:4px;margin-bottom:22px;flex-wrap:wrap}.pages a{color:#cfc9d8;text-decoration:none;font:600 15px Anuphan,sans-serif;padding:8px 16px;border-radius:999px;border:1px solid #3a3641}.pages a:hover,.pages a:focus-visible{border-color:#ff5c9a;color:#fff;outline:none}.pages a[aria-current]{background:#f4f2f7;color:#141217;border-color:#f4f2f7}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -101,6 +102,7 @@ footer a{color:#ff8fbb}
 
 <header class="band top">
 <div class="wrap">
+<div class="pages" role="navigation" aria-label="หน้า"><a href="./" aria-current="page">วิธีเล่น (กฎ FU)</a><a href="setting/">โลกของเกม</a></div>
 <div class="badge"><i style="background:#ff5c9a"></i>คู่มือพนักงานใหม่ จุนซุย · สำหรับคนที่เคยเล่น D&amp;D</div>
 <h1>เล่น Pure Outsider ด้วยกฎ Fabula Ultima</h1>
 <p class="lead">ไม่มี d20 ไม่มี spell slot ไม่ตายเพราะดวง ทอยทีไรใช้ลูกเต๋า 2 ลูกจากค่าสถานะ ลองกดทอยข้างล่างก่อนเลย</p>
@@ -109,7 +111,7 @@ footer a{color:#ff8fbb}
 </header>
 
 <nav class="scroll" aria-label="สารบัญ">
-<a href="#roll">ทอยเช็ก</a><a href="#stats">ค่าสถานะ</a><a href="#story">Fabula Point · Bond</a><a href="#class">คลาส</a><a href="#combat">ต่อสู้</a><a href="#clock">นาฬิกา</a><a href="#world">กฎ Pure Outsider</a><a href="#foundry">ใช้ Foundry</a><a href="#cheat">ชีทเทียบ D&amp;D</a><a href="#src">แหล่งอ้างอิง</a>
+<a href="#roll">ทอยเช็ก</a><a href="#stats">ค่าสถานะ</a><a href="#story">Fabula Point · Bond</a><a href="#class">คลาส</a><a href="#combat">ต่อสู้</a><a href="#clock">นาฬิกา</a><a href="#world">กฎ Pure Outsider</a><a href="setting/">โลกของเกม →</a><a href="#foundry">ใช้ Foundry</a><a href="#cheat">ชีทเทียบ D&amp;D</a><a href="#src">แหล่งอ้างอิง</a>
 </nav>
 
 <main>
