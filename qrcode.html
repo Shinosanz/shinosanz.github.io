@@ -1,47 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>QR Code Generator — Shinosan</title>
-<meta name="description" content="Generate a QR code from any link, quickly.">
-<meta name="theme-color" content="#0b0e14">
+<meta name="description" content="สร้าง QR code จากลิงก์อะไรก็ได้ในคลิกเดียว">
+<meta name="theme-color" content="#4a3540">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
 </head>
 <body>
 
+<div id="loader" aria-hidden="true"></div>
+<div class="bg-img"></div>
+
 <nav class="nav">
-  <a class="nav-brand" href="./" aria-label="Home">
-    <svg viewBox="0 0 100 100" width="28" height="28">
-      <path d="M21 3 C13 9 9 24 14 36 C9 42 4 44 6 49 C0 62 4 78 18 88 C28 95 40 97 50 97 C60 97 72 95 82 88 C96 78 100 62 94 49 C96 44 91 42 86 36 C91 24 88 9 79 3 C74 10 68 14 61 18 C55 14 46 14 40 18 C33 14 27 10 21 3 Z"></path>
-      <path d="M22 48 L40 56 L40 62 L24 58 Z" fill="#0b0e14"></path>
-      <path d="M78 48 L60 56 L60 62 L76 58 Z" fill="#0b0e14"></path>
-    </svg>
-    <span>Shinosan</span>
-  </a>
-  <div class="nav-links">
-    <a class="nav-link" href="./">Home</a>
-    <a class="nav-link" href="./convertThai">แปลงภาษา</a>
-    <a class="nav-link active" href="./qrcode" aria-current="page">QR Code</a>
-  </div>
+  <a class="nav-brand" href="./" aria-label="Shinosan home"><img src="assets/logo.svg" alt="" width="44" height="44"></a>
+  <a class="nav-link" href="./">Home</a>
+  <a class="nav-link" href="./convertThai">แปลงภาษา</a>
+  <a class="nav-link active" href="./qrcode" aria-current="page">QRCode</a>
 </nav>
 
-<main class="tool-main">
-  <div class="tool-card narrow">
-    <label for="qrText" class="tool-title">ใส่ลิ้งเข้าไปเลยลูก</label>
-    <input class="tool-input" type="text" placeholder="ลิ้งอะลูก ลิ้ง" id="qrText" style="margin-bottom:24px;">
-
-    <div class="qr-box">
-      <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.youtube.com/watch?v=dQw4w9WgXcQ" alt="Generated QR code" id="qrImage" width="180" height="180">
-    </div>
-
-    <div>
-      <button class="btn-accent" onclick="generatorQR()">Generate</button>
-    </div>
+<main>
+  <div class="info narrow">
+    <h1 class="tool-title"><label for="qrText">ใส่ลิ้งเข้าไปเลยลูก</label></h1>
+    <input class="tool-input" type="text" placeholder="ลิ้งอะลูก ลิ้ง" id="qrText" autocomplete="off">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&amp;data=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ" alt="Generated QR code" id="qrImage" width="182" height="182">
+    <button class="btn" type="button" onclick="generatorQR()">Generate</button>
   </div>
 </main>
 

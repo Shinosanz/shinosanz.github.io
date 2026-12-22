@@ -5,52 +5,45 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shinosan — Streaming / Roleplaying</title>
 <meta name="description" content="Shinosan — streamer and roleplayer. Find me on YouTube, Twitch, Discord and more.">
-<meta name="theme-color" content="#0b0e14">
+<meta name="theme-color" content="#4a3540">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
 </head>
 <body>
 
+<div id="loader" aria-hidden="true"></div>
+<div class="bg-img"></div>
+
 <nav class="nav">
-  <a class="nav-brand" href="./" aria-label="Home">
-    <svg viewBox="0 0 100 100" width="28" height="28">
-      <path d="M21 3 C13 9 9 24 14 36 C9 42 4 44 6 49 C0 62 4 78 18 88 C28 95 40 97 50 97 C60 97 72 95 82 88 C96 78 100 62 94 49 C96 44 91 42 86 36 C91 24 88 9 79 3 C74 10 68 14 61 18 C55 14 46 14 40 18 C33 14 27 10 21 3 Z"></path>
-      <path d="M22 48 L40 56 L40 62 L24 58 Z" fill="#0b0e14"></path>
-      <path d="M78 48 L60 56 L60 62 L76 58 Z" fill="#0b0e14"></path>
-    </svg>
-    <span>Shinosan</span>
-  </a>
-  <div class="nav-links">
-    <a class="nav-link active" href="./" aria-current="page">Home</a>
-    <a class="nav-link" href="./convertThai">แปลงภาษา</a>
-    <a class="nav-link" href="./qrcode">QR Code</a>
-  </div>
+  <a class="nav-brand" href="./" aria-label="Shinosan home"><img src="assets/logo.svg" alt="" width="44" height="44"></a>
+  <a class="nav-link active" href="./" aria-current="page">Home</a>
+  <a class="nav-link" href="./convertThai">แปลงภาษา</a>
+  <a class="nav-link" href="./qrcode">QRCode</a>
 </nav>
 
-<a class="visually-hidden" rel="me" href="https://mastodon.social/@shinosan" style="position:absolute; left:-9999px;">Mastodon</a>
-<a class="visually-hidden" rel="me" href="https://mstdn.social/@shinosan" style="position:absolute; left:-9999px;">Mastodon</a>
-
-<main class="home-main">
-  <div class="home-bg"></div>
-  <div class="home-content">
-    <img class="profile-pic" src="assets/shinopfp.jpg" alt="Shinosan profile picture" width="132" height="132">
+<main>
+  <div class="info">
+    <img class="profilePic" src="assets/shinopfp.jpg" alt="Shinosan profile picture" width="240" height="240">
     <h1>Shinosan</h1>
-    <div class="tagline">Streaming / Roleplaying</div>
+    <p class="tagline">Streaming / Roleplaying</p>
 
-    <div class="social-icons">
-      <a href="https://youtube.com/@Shinosanz" target="_blank" rel="noopener" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5L15.8 12Z"></path></svg></a>
-      <a href="https://www.facebook.com/shimoto.kayari/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"></path></svg></a>
-      <a href="https://www.twitch.tv/shinosanz" target="_blank" rel="noopener" aria-label="Twitch"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4 2 2 6.5v13.7h5.4V23l3.6-2.8h4L21.5 14V2ZM19.7 13l-3 3h-3.6l-2.6 2v-2H7V3.8h12.7Z"></path><path d="M16.4 6.9h1.8v5.4h-1.8Zm-4.9 0h1.8v5.4h-1.8Z"></path></svg></a>
-      <a href="https://discord.com/invite/4NKy6DUNxS" target="_blank" rel="noopener" aria-label="Discord"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.3 3l-.3.5c1.8.4 2.9.9 4 1.6a13.7 13.7 0 0 0-11.9 0c1.1-.7 2.2-1.2 4-1.6L10.8 3a19.8 19.8 0 0 0-5 1.4C2.7 8.3 1.9 12.1 2.3 15.8a20 20 0 0 0 6 3l1-1.5c-.9-.3-1.7-.7-2.4-1.2l.4-.3c3.4 1.6 7.1 1.6 10.5 0l.4.3c-.7.5-1.5.9-2.4 1.2l1 1.5c1.7-.5 3.6-1.4 5.9-3 .5-4.5-.7-8.2-3-11.4ZM9 13.7c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Zm6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Z"></path></svg></a>
+    <div class="social-icon">
+      <a href="https://youtube.com/@Shinosanz" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube" style="color: #ff0000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5L15.8 12Z"></path></svg></a>
+      <a href="https://www.facebook.com/shimoto.kayari/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" style="color: #005eff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"></path></svg></a>
+      <a href="https://www.twitch.tv/shinosanz" target="_blank" rel="noopener" aria-label="Twitch" title="Twitch" style="color: #c800ff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2 2 6.5v13.7h5.4V23l3.6-2.8h4L21.5 14V2ZM19.7 13l-3 3h-3.6l-2.6 2v-2H7V3.8h12.7Z"></path><path d="M16.4 6.9h1.8v5.4h-1.8Zm-4.9 0h1.8v5.4h-1.8Z"></path></svg></a>
+      <a href="https://mstdn.social/@shinosan" target="_blank" rel="me noopener" aria-label="Mastodon" title="Mastodon" style="color: #9f1bd0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"></path></svg></a>
+      <a href="https://discord.com/invite/4NKy6DUNxS" target="_blank" rel="noopener" aria-label="Discord" title="Discord" style="color: #0d6efd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.3 3l-.3.5c1.8.4 2.9.9 4 1.6a13.7 13.7 0 0 0-11.9 0c1.1-.7 2.2-1.2 4-1.6L10.8 3a19.8 19.8 0 0 0-5 1.4C2.7 8.3 1.9 12.1 2.3 15.8a20 20 0 0 0 6 3l1-1.5c-.9-.3-1.7-.7-2.4-1.2l.4-.3c3.4 1.6 7.1 1.6 10.5 0l.4.3c-.7.5-1.5.9-2.4 1.2l1 1.5c1.7-.5 3.6-1.4 5.9-3 .5-4.5-.7-8.2-3-11.4ZM9 13.7c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Zm6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Z"></path></svg></a>
     </div>
   </div>
 </main>
 
 <footer>&copy; 2026 Shinosan. All rights reserved.</footer>
 
-<script src="script.js"></script>
+<!-- Mastodon verify -->
+<a class="visually-hidden" rel="me" href="https://mastodon.social/@shinosan" tabindex="-1" aria-hidden="true">Mastodon</a>
+
 </body>
 </html>

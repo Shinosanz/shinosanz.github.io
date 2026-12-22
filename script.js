@@ -1,29 +1,3 @@
-// Preloader
-
-var loader;
-
-function loadNow(opacity) {
-    if (opacity <= 0) {
-        displayContent();
-    } else {
-        loader.style.opacity = opacity;
-        window.setTimeout(function() {
-            loadNow(opacity - 0.05);
-        }, 50);
-    }
-}
-
-function displayContent() {
-    loader.style.display = 'none';
-}
-
-document.addEventListener("DOMContentLoaded", function() {
-
-    loader = document.getElementById('loader');
-    if (loader) loadNow(1);
-
-});
-
 // Convert between English-layout typing and Thai (Kedmanee) layout
 const EN_TO_TH = {
   '1': 'ๅ', '!': '+',
@@ -145,3 +119,14 @@ function copyFunc() {
 // Live conversion while typing (only on the converter page)
 const langInput = document.getElementById('changelang');
 if (langInput) langInput.addEventListener('input', translateAndDisplay);
+
+// QR code
+function generatorQR() {
+  const text = document.getElementById('qrText').value;
+  if (!text) return;
+  document.getElementById('qrImage').src =
+    'https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=' + encodeURIComponent(text);
+}
+
+const qrInput = document.getElementById('qrText');
+if (qrInput) qrInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') generatorQR(); });
